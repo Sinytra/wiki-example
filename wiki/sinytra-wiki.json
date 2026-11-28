@@ -1,0 +1,8 @@
+{
+  "schema": "1",
+  "id": "examplemod",
+  "modid": "examplemod",
+  "platforms": {
+    "modrinth": "examplemod"
+  }
+}

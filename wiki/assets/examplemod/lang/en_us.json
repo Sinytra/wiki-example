@@ -1,0 +1,8 @@
+{
+  "block.examplemod.zinc_ore": "Zinc Ore",
+  "item.examplemod.raw_zinc": "Raw Zinc",
+  "item.examplemod.zinc_ingot": "Zinc Ingot",
+  "item.examplemod.brass_ingot": "Brass Ingot",
+  "item.examplemod.brass_cog": "Brass Cog",
+  "item.examplemod.wrench": "Wrench"
+}

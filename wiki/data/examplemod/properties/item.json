@@ -1,0 +1,26 @@
+{
+  "examplemod:zinc_ore": {
+    "stack_size": 64,
+    "required_tool": "minecraft:stone_pickaxe",
+    "hardness": 3.0,
+    "blast_resistance": 3.0,
+    "flammable": false
+  },
+  "examplemod:raw_zinc": {
+    "stack_size": 64
+  },
+  "examplemod:zinc_ingot": {
+    "stack_size": 64
+  },
+  "examplemod:brass_ingot": {
+    "stack_size": 64
+  },
+  "examplemod:brass_cog": {
+    "stack_size": 64
+  },
+  "examplemod:wrench": {
+    "stack_size": 1,
+    "durability": 250,
+    "rarity": "common"
+  }
+}

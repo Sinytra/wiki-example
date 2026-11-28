@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "examplemod:brass_ingot",
+    "N": "minecraft:iron_nugget"
+  },
+  "pattern": [
+    " B ",
+    "BNB",
+    " B "
+  ],
+  "result": {
+    "count": 2,
+    "id": "examplemod:brass_cog"
+  }
+}

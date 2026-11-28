@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "ingredient": "examplemod:raw_zinc",
+  "result": {
+    "id": "examplemod:zinc_ingot"
+  }
+}

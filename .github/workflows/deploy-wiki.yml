@@ -1,0 +1,17 @@
+name: Deploy wiki
+
+on:
+  push:
+    branches: [master]
+    paths: ['wiki/**']
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+    steps:
+      - uses: sinytra/wiki-deploy-action@v1
+        with:
+          project: examplemod

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": "examplemod:brass_ingot",
+    "C": "examplemod:brass_cog",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "B B",
+    " C ",
+    " S "
+  ],
+  "result": {
+    "id": "examplemod:wrench"
+  }
+}

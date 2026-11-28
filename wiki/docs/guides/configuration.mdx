@@ -1,0 +1,19 @@
+# Configuration
+
+The Example Mod can be configured using the `examplemod-common.toml` file in your game's `config` folder.
+
+```toml examplemod-common.toml
+[worldgen]
+# Whether zinc ore generates in the world
+generateZincOre = true
+# Number of zinc ore veins per chunk
+zincVeinsPerChunk = 8
+
+[tools]
+# Wrench uses before it breaks
+wrenchDurability = 250
+```
+
+> [!CAUTION]- Changing world generation
+> Disabling zinc ore generation only affects newly generated chunks. Ore that has already been generated stays in your
+> world.
